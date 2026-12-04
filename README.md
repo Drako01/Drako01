@@ -99,7 +99,7 @@ This is **ongoing product development**, not a claim that every planned module i
 ### ArmotuSitio IDE — AI coding, without losing control
 
 <a href="https://armotusitio.com.ar/ide/">
-  <img src="assets/projects/armotusitio-ide.svg" alt="ArmotuSitio IDE — download for Windows x64 and Linux x64" width="100%" />
+  <img src="assets\profile\armotusitio.png" alt="ArmotuSitio IDE — download for Windows x64 and Linux x64" width="100%" />
 </a>
 
 **ArmotuSitio IDE** is my own code editor, built on **Code - OSS**, where **Claude Code** and **Codex** work on your project under the permissions you approve.
