@@ -118,15 +118,15 @@ A growing collection of **production-oriented VS Code extensions**, built for CI
 
 <!-- OPEN_VSX_EXTENSIONS:START -->
 <p align="center">
-  <a href="https://open-vsx.org/extension/armotusitio/orquestivo"><img src="assets/open-vsx/orquestivo.png" width="29%" alt="Orquestivo — v0.3.0; 1,188 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/orquestivo"><img src="assets/open-vsx/orquestivo.png" width="29%" alt="Orquestivo — v0.3.0; 1,213 downloads" /></a>
   &emsp;
-  <a href="https://open-vsx.org/extension/armotusitio/probato-pr"><img src="assets/open-vsx/probato-pr.png" width="29%" alt="Probato PR — v1.1.5; 3,245 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/probato-pr"><img src="assets/open-vsx/probato-pr.png" width="29%" alt="Probato PR — v1.1.5; 3,268 downloads" /></a>
   &emsp;
-  <a href="https://open-vsx.org/extension/armotusitio/indizivo"><img src="assets/open-vsx/indizivo.png" width="29%" alt="Indizivo — v0.3.0; 1,369 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/indizivo"><img src="assets/open-vsx/indizivo.png" width="29%" alt="Indizivo — v0.3.0; 1,394 downloads" /></a>
 </p>
 
 <p align="center">
-  <a href="https://open-vsx.org/extension/armotusitio/saturivo"><img src="assets/open-vsx/saturivo.png" width="29%" alt="Saturivo — v1.0.0; 1,286 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/saturivo"><img src="assets/open-vsx/saturivo.png" width="29%" alt="Saturivo — v1.0.0; 1,321 downloads" /></a>
   &emsp;
   <a href="https://open-vsx.org/extension/armotusitio/armotusitio-icons"><img src="assets/open-vsx/armotusitio-icons.png" width="29%" alt="ArmoTuSitio Icons — v0.2.0; 665 downloads" /></a>
   &emsp;
@@ -134,19 +134,19 @@ A growing collection of **production-oriented VS Code extensions**, built for CI
 </p>
 
 <p align="center">
-  <a href="https://open-vsx.org/extension/armotusitio/contractivo"><img src="assets/open-vsx/contractivo.png" width="29%" alt="Contractivo — v0.1.2; 180 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/contractivo"><img src="assets/open-vsx/contractivo.png" width="29%" alt="Contractivo — v0.1.2; 202 downloads" /></a>
   &emsp;
-  <a href="https://open-vsx.org/extension/armotusitio/noditrivo"><img src="assets/open-vsx/noditrivo.png" width="29%" alt="Noditrivo — v0.1.1; 585 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/noditrivo"><img src="assets/open-vsx/noditrivo.png" width="29%" alt="Noditrivo — v0.1.1; 605 downloads" /></a>
   &emsp;
-  <a href="https://open-vsx.org/extension/armotusitio/persistivo"><img src="assets/open-vsx/persistivo.png" width="29%" alt="Persistivo — v0.5.0; 397 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/persistivo"><img src="assets/open-vsx/persistivo.png" width="29%" alt="Persistivo — v0.5.0; 419 downloads" /></a>
 </p>
 
 <p align="center">
-  <a href="https://open-vsx.org/extension/armotusitio/vestigivo"><img src="assets/open-vsx/vestigivo.png" width="29%" alt="Vestigivo RCA — v0.2.0; 880 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/vestigivo"><img src="assets/open-vsx/vestigivo.png" width="29%" alt="Vestigivo RCA — v0.2.0; 901 downloads" /></a>
   &emsp;
-  <a href="https://open-vsx.org/extension/armotusitio/vinculivo"><img src="assets/open-vsx/vinculivo.png" width="29%" alt="Vinculivo — v0.3.0; 887 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/vinculivo"><img src="assets/open-vsx/vinculivo.png" width="29%" alt="Vinculivo — v0.3.0; 907 downloads" /></a>
   &emsp;
-  <a href="https://open-vsx.org/extension/armotusitio/vivativo"><img src="assets/open-vsx/vivativo.png" width="29%" alt="Vivativo — v0.1.1; 306 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/vivativo"><img src="assets/open-vsx/vivativo.png" width="29%" alt="Vivativo — v0.1.1; 326 downloads" /></a>
 </p>
 <!-- OPEN_VSX_EXTENSIONS:END -->
 
