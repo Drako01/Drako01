@@ -72,7 +72,7 @@ The selection highlighted Saturivo's network security implementation, particular
 ### ArmotuSitio 2.0 — Business platform & work management
 
 <a href="https://armotusitio.com.ar/">
-  <img src="assets/projects/armotusitio-platform.svg" alt="ArmotuSitio 2.0 — business platform and work management" width="100%" />
+  <img src="assets\profile\armotusitio.png" alt="ArmotuSitio 2.0 — business platform and work management" width="100%" />
 </a>
 
 **ArmotuSitio 2.0** is my flagship business software project: an actively developed, modular platform that brings operational workflows, customer management, and project delivery into a unified experience.
@@ -99,7 +99,7 @@ This is **ongoing product development**, not a claim that every planned module i
 ### ArmotuSitio IDE — AI coding, without losing control
 
 <a href="https://armotusitio.com.ar/ide/">
-  <img src="assets\profile\armotusitio.png" alt="ArmotuSitio IDE — download for Windows x64 and Linux x64" width="100%" />
+  <img src="assets\profile\armotusitio-ide.png" alt="ArmotuSitio IDE — download for Windows x64 and Linux x64" width="100%" />
 </a>
 
 **ArmotuSitio IDE** is my own code editor, built on **Code - OSS**, where **Claude Code** and **Codex** work on your project under the permissions you approve.
