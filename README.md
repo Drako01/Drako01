@@ -40,6 +40,16 @@ The selection highlighted Saturivo's network security implementation, particular
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/Drako01/badge.svg)](https://hub.xerj.org/contributors/Drako01)
 
+### Probato PR — AI Lounge Builder Community
+
+In December 2026, [Probato PR](https://open-vsx.org/extension/armotusitio/probato-pr), my open-source VS Code extension for evidence-based code review and pull request validation, received recognition from **AI Lounge**, resulting in a direct invitation to join its AI Builder Community.
+
+The recognition highlighted Probato PR's distinctive approach to software engineering: distinguishing what Git changes actually prove from what they only suggest, promoting evidence-driven development, transparency, and human oversight in AI-assisted software engineering.
+
+[**AI Lounge**](https://lounge.ai/) · [Probato PR — Open VSX](https://open-vsx.org/extension/armotusitio/probato-pr)
+
+[![AI Lounge — AI Builder Community](https://img.shields.io/badge/AI_LOUNGE-AI_BUILDER_COMMUNITY-7054b5?labelColor=141b22)](https://lounge.ai/)
+
 <a id="professional-focus"></a>
 <img src="assets/sections/professional-focus.svg" alt="Professional focus" height="52" />
 
