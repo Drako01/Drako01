@@ -40,8 +40,6 @@ The selection highlighted Saturivo's network security implementation, particular
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/Drako01/badge.svg)](https://hub.xerj.org/contributors/Drako01)
 
-
-
 <a id="professional-focus"></a>
 <img src="assets/sections/professional-focus.svg" alt="Professional focus" height="52" />
 
@@ -110,6 +108,12 @@ This is **ongoing product development**, not a claim that every planned module i
 - **Distribution:** Open VSX extension catalog, signed update manifests and SHA-256 checksums for every installer.
 
 **[Download ArmotuSitio IDE](https://armotusitio.com.ar/ide/)** — Windows x64 (installer and portable) and Linux x64 (`.deb`, `.rpm`, `.tar.gz`).
+
+<a href="https://armotusitio.com.ar/ide/">
+  <img src="assets\projects\ArmoTuSitio_IDE_ecosistema.png" alt="ArmotuSitio IDE — download for Windows x64 and Linux x64" width="100%" />
+</a>
+
+---
 
 <a id="vs-code-extensions"></a>
 <img src="assets/sections/vs-code-extensions.svg" alt="VS Code extensions" height="52" />
