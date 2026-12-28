@@ -150,7 +150,7 @@ A growing collection of **production-oriented VS Code extensions**, built for CI
 <p align="center">
   <a href="https://open-vsx.org/extension/armotusitio/contractivo"><img src="assets/open-vsx/contractivo.png" width="29%" alt="Contractivo — v0.2.0; 499 downloads" /></a>
   &emsp;
-  <a href="https://open-vsx.org/extension/armotusitio/noditrivo"><img src="assets/open-vsx/noditrivo.png" width="29%" alt="Noditrivo — v0.2.0; 870 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/noditrivo"><img src="assets/open-vsx/noditrivo.png" width="29%" alt="Noditrivo — v0.2.0; 871 downloads" /></a>
   &emsp;
   <a href="https://open-vsx.org/extension/armotusitio/persistivo"><img src="assets/open-vsx/persistivo.png" width="29%" alt="Persistivo — v1.1.0; 859 downloads" /></a>
 </p>
@@ -158,7 +158,7 @@ A growing collection of **production-oriented VS Code extensions**, built for CI
 <p align="center">
   <a href="https://open-vsx.org/extension/armotusitio/vestigivo"><img src="assets/open-vsx/vestigivo.png" width="29%" alt="Vestigivo RCA — v0.3.0; 1,175 downloads" /></a>
   &emsp;
-  <a href="https://open-vsx.org/extension/armotusitio/vinculivo"><img src="assets/open-vsx/vinculivo.png" width="29%" alt="Vinculivo — v0.4.0; 1,187 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/vinculivo"><img src="assets/open-vsx/vinculivo.png" width="29%" alt="Vinculivo — v0.4.0; 1,188 downloads" /></a>
   &emsp;
   <a href="https://open-vsx.org/extension/armotusitio/vivativo"><img src="assets/open-vsx/vivativo.png" width="29%" alt="Vivativo — v0.2.1; 588 downloads" /></a>
 </p>
