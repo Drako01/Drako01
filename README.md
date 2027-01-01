@@ -134,7 +134,7 @@ A growing collection of **production-oriented VS Code extensions**, built for CI
 <p align="center">
   <a href="https://open-vsx.org/extension/armotusitio/orquestivo"><img src="assets/open-vsx/orquestivo.png" width="29%" alt="Orquestivo — v0.4.0; 1,481 downloads" /></a>
   &emsp;
-  <a href="https://open-vsx.org/extension/armotusitio/probato-pr"><img src="assets/open-vsx/probato-pr.png" width="29%" alt="Probato PR — v1.2.1; 3,834 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/probato-pr"><img src="assets/open-vsx/probato-pr.png" width="29%" alt="Probato PR — v1.2.1; 3,835 downloads" /></a>
   &emsp;
   <a href="https://open-vsx.org/extension/armotusitio/indizivo"><img src="assets/open-vsx/indizivo.png" width="29%" alt="Indizivo — v0.4.0; 1,679 downloads" /></a>
 </p>
@@ -152,7 +152,7 @@ A growing collection of **production-oriented VS Code extensions**, built for CI
   &emsp;
   <a href="https://open-vsx.org/extension/armotusitio/noditrivo"><img src="assets/open-vsx/noditrivo.png" width="29%" alt="Noditrivo — v0.2.0; 889 downloads" /></a>
   &emsp;
-  <a href="https://open-vsx.org/extension/armotusitio/persistivo"><img src="assets/open-vsx/persistivo.png" width="29%" alt="Persistivo — v1.1.0; 878 downloads" /></a>
+  <a href="https://open-vsx.org/extension/armotusitio/persistivo"><img src="assets/open-vsx/persistivo.png" width="29%" alt="Persistivo — v1.1.0; 879 downloads" /></a>
 </p>
 
 <p align="center">
